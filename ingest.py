@@ -35,6 +35,8 @@ FRAME_CACHE_DIR = BASE_DIR / ".frame_cache"
 # are grouped so the model loads once.  Memory is freed between groups.
 PIPELINE_GROUPS = [
     ["pe_core"],
+    ["qwen3vl_2b"],
+    ["qwen3vl_8b"],
     ["jina_single", "jina_grid"],
     ["jina_native_3d"],
 ]

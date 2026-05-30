@@ -12,8 +12,12 @@ All pipelines implement the `BaseEmbeddingPipeline` ABC so new models can be add
 | **Jina v4 Single Frame** | `jina-embeddings-v4` (~3.8B) | Single frame via sentence-transformers | 2048 | 0.45 |
 | **Jina v4 Grid Composite** | `jina-embeddings-v4` (~3.8B) | 4 frames stitched into 2x2 grid | 2048 | 0.75 |
 | **Jina v4 Native 3D** | `jina-embeddings-v4` (~3.8B) | 4-frame video chunks via Qwen2.5-VL MRoPE | varies | WIP |
+| **Qwen3-VL-Embedding 2B** | `Qwen3-VL-Embedding-2B` (~2B) | Single frame, unified VL embed space | 2048 | 1.68† |
+| **Qwen3-VL-Embedding 8B** | `Qwen3-VL-Embedding-8B` (~8B) | Single frame, unified VL embed space | 4096 | 0.75† |
 
-**Vector space isolation:** Every pipeline uses its own text encoder for queries. PE-Core text vectors only query PE-Core image vectors. Jina text vectors only query Jina vectors.
+† Qwen3-VL throughput measured on an Apple M1 Ultra (other rows predate that run). See [`QWEN_VS_PECORE.md`](QWEN_VS_PECORE.md) for the full head-to-head vs PE-Core (throughput + per-query results + verdict).
+
+**Vector space isolation:** Every pipeline uses its own text encoder for queries. PE-Core text vectors only query PE-Core image vectors. Jina text vectors only query Jina vectors. Qwen3-VL embeds frames and queries into one unified multimodal space.
 
 ## Architecture
 

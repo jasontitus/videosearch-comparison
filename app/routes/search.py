@@ -55,6 +55,19 @@ def search(q: str, db: Session = Depends(get_db)):
         groups.setdefault(model_id, []).append(pname)
 
     for model_id, pipeline_names in groups.items():
+        # Skip groups with no ingested data — otherwise we'd load a model
+        # (potentially several GB) just to encode a query against an empty
+        # table, e.g. an un-ingested 8B or Jina pipeline.
+        counts = {
+            pname: db.execute(
+                text("SELECT COUNT(*) FROM embeddings WHERE pipeline_name = :n"),
+                {"n": pname},
+            ).scalar()
+            for pname in pipeline_names
+        }
+        if not any(counts.values()):
+            continue
+
         # Pick the first pipeline in the group as the text encoder
         encoder_pipeline = get_pipeline(pipeline_names[0], device=device)
 

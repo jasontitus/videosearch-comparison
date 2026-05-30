@@ -60,3 +60,23 @@ For a typical 5-minute video (300 frames at 1 FPS):
 | **Total (all 3 pipelines)** | **~34 min** | |
 
 Full run across 15 videos (5,764 frames): **9h 50m**
+
+## Qwen3-VL-Embedding vs PE-Core (Apple M1 Ultra, MPS, fp16)
+
+Head-to-head on 7 videos / 513 frames @1 FPS. Full report + per-query results in
+[`QWEN_VS_PECORE.md`](QWEN_VS_PECORE.md).
+
+| Pipeline | Dim | Load (s) | Embed (s) | Frames/s | ms/frame | Rel. cost |
+|---|---:|---:|---:|---:|---:|---:|
+| **PE-Core L14** | 1024 | 5.1 | 29.9 | **17.15** | 58 | 1× |
+| **Qwen3-VL-Embedding 2B** | 2048 | 12.4 | 304.6 | **1.68** | 594 | ~10× |
+| **Qwen3-VL-Embedding 8B** | 4096 | 44.9 | 682.9 | **0.75** | 1331 | ~23× |
+
+- PE-Core's 17 fps here vs 7 fps above is the M1 Ultra (48–64 GPU cores) vs the
+  M2 Max (30–38 cores) — ~2.4× the GPU.
+- All three produce valid, unit-normalized, fully-distinct vectors (verified:
+  0 NaN, 513/513 unique, image→image retrieval clusters by video + timestamp).
+- **Quality:** Qwen separates relevant results far more decisively (mean top-1→top-5
+  gap 0.034/0.037 vs PE-Core's 0.015). 2B ≈ 8B for this corpus, so the **2B is the
+  sweet spot**. Absolute cosines are *not* comparable across models (PE-Core's CLIP
+  temperature yields low values by design).

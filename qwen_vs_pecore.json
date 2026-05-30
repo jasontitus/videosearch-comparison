@@ -1,0 +1,941 @@
+{
+  "device": "mps",
+  "num_videos": 7,
+  "total_frames": 513,
+  "total_video_seconds": 511.1,
+  "queries": [
+    "a police officer detaining a person",
+    "a person being handcuffed",
+    "a distressed family with young children",
+    "people protesting in the street",
+    "a politician or official speaking to the press",
+    "a car driving on a city street",
+    "someone recording video on a phone",
+    "federal agents in tactical vests"
+  ],
+  "pipelines": {
+    "pe_core": {
+      "display_name": "PE-Core L14",
+      "embedding_dim": 1024,
+      "embeddings": 513,
+      "load_seconds": 5.1,
+      "embed_seconds": 29.9,
+      "fps": 17.151,
+      "ms_per_frame": 58.3
+    },
+    "qwen3vl_2b": {
+      "display_name": "Qwen3-VL-Embedding 2B",
+      "embedding_dim": 2048,
+      "embeddings": 513,
+      "load_seconds": 12.4,
+      "embed_seconds": 304.6,
+      "fps": 1.684,
+      "ms_per_frame": 593.7
+    },
+    "qwen3vl_8b": {
+      "display_name": "Qwen3-VL-Embedding 8B",
+      "embedding_dim": 4096,
+      "embeddings": 513,
+      "load_seconds": 44.9,
+      "embed_seconds": 682.9,
+      "fps": 0.751,
+      "ms_per_frame": 1331.2
+    }
+  },
+  "search_results": {
+    "pe_core": {
+      "a police officer detaining a person": [
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 38.0,
+          "t_end": 39.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/38.00.jpg",
+          "similarity": 0.251
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 26.0,
+          "t_end": 27.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/26.00.jpg",
+          "similarity": 0.247
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 40.0,
+          "t_end": 41.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/40.00.jpg",
+          "similarity": 0.2457
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 39.0,
+          "t_end": 40.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/39.00.jpg",
+          "similarity": 0.2428
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 28.0,
+          "t_end": 29.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/28.00.jpg",
+          "similarity": 0.2388
+        }
+      ],
+      "a person being handcuffed": [
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 5.0,
+          "t_end": 6.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/5.00.jpg",
+          "similarity": 0.2294
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 44.0,
+          "t_end": 45.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/44.00.jpg",
+          "similarity": 0.2202
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 40.0,
+          "t_end": 41.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/40.00.jpg",
+          "similarity": 0.2202
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 39.0,
+          "t_end": 40.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/39.00.jpg",
+          "similarity": 0.2192
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 23.0,
+          "t_end": 24.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/23.00.jpg",
+          "similarity": 0.2178
+        }
+      ],
+      "a distressed family with young children": [
+        {
+          "filename": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME.mp4",
+          "t_start": 2.0,
+          "t_end": 3.0,
+          "thumbnail": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME/2.00.jpg",
+          "similarity": 0.2029
+        },
+        {
+          "filename": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME.mp4",
+          "t_start": 3.0,
+          "t_end": 4.0,
+          "thumbnail": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME/3.00.jpg",
+          "similarity": 0.1981
+        },
+        {
+          "filename": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME.mp4",
+          "t_start": 1.0,
+          "t_end": 2.0,
+          "thumbnail": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME/1.00.jpg",
+          "similarity": 0.1942
+        },
+        {
+          "filename": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME.mp4",
+          "t_start": 0.0,
+          "t_end": 1.0,
+          "thumbnail": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME/0.00.jpg",
+          "similarity": 0.1869
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 16.0,
+          "t_end": 17.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./16.00.jpg",
+          "similarity": 0.1804
+        }
+      ],
+      "people protesting in the street": [
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 0.0,
+          "t_end": 1.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/0.00.jpg",
+          "similarity": 0.2
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 6.0,
+          "t_end": 7.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./6.00.jpg",
+          "similarity": 0.1917
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 24.0,
+          "t_end": 25.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/24.00.jpg",
+          "similarity": 0.1857
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 10.0,
+          "t_end": 11.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./10.00.jpg",
+          "similarity": 0.1852
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 21.0,
+          "t_end": 22.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./21.00.jpg",
+          "similarity": 0.183
+        }
+      ],
+      "a politician or official speaking to the press": [
+        {
+          "filename": "1qjxfrk_Q_ Trump said that ICE has made some mistakes. What steps is the admin taking to rectify those Vance_ Well, of course there have been mistakes. You're always gonna have mistakes in law enforcement.mp4",
+          "t_start": 3.0,
+          "t_end": 4.0,
+          "thumbnail": "1qjxfrk_Q_ Trump said that ICE has made some mistakes. What steps is the admin taking to rectify those Vance_ Well, of course there have been mistakes. You're always gonna have mistakes in law enforcement/3.00.jpg",
+          "similarity": 0.2117
+        },
+        {
+          "filename": "1qjxfrk_Q_ Trump said that ICE has made some mistakes. What steps is the admin taking to rectify those Vance_ Well, of course there have been mistakes. You're always gonna have mistakes in law enforcement.mp4",
+          "t_start": 10.0,
+          "t_end": 11.0,
+          "thumbnail": "1qjxfrk_Q_ Trump said that ICE has made some mistakes. What steps is the admin taking to rectify those Vance_ Well, of course there have been mistakes. You're always gonna have mistakes in law enforcement/10.00.jpg",
+          "similarity": 0.21
+        },
+        {
+          "filename": "1qjxfrk_Q_ Trump said that ICE has made some mistakes. What steps is the admin taking to rectify those Vance_ Well, of course there have been mistakes. You're always gonna have mistakes in law enforcement.mp4",
+          "t_start": 9.0,
+          "t_end": 10.0,
+          "thumbnail": "1qjxfrk_Q_ Trump said that ICE has made some mistakes. What steps is the admin taking to rectify those Vance_ Well, of course there have been mistakes. You're always gonna have mistakes in law enforcement/9.00.jpg",
+          "similarity": 0.2091
+        },
+        {
+          "filename": "1qjxfrk_Q_ Trump said that ICE has made some mistakes. What steps is the admin taking to rectify those Vance_ Well, of course there have been mistakes. You're always gonna have mistakes in law enforcement.mp4",
+          "t_start": 4.0,
+          "t_end": 5.0,
+          "thumbnail": "1qjxfrk_Q_ Trump said that ICE has made some mistakes. What steps is the admin taking to rectify those Vance_ Well, of course there have been mistakes. You're always gonna have mistakes in law enforcement/4.00.jpg",
+          "similarity": 0.2086
+        },
+        {
+          "filename": "1qjxfrk_Q_ Trump said that ICE has made some mistakes. What steps is the admin taking to rectify those Vance_ Well, of course there have been mistakes. You're always gonna have mistakes in law enforcement.mp4",
+          "t_start": 6.0,
+          "t_end": 7.0,
+          "thumbnail": "1qjxfrk_Q_ Trump said that ICE has made some mistakes. What steps is the admin taking to rectify those Vance_ Well, of course there have been mistakes. You're always gonna have mistakes in law enforcement/6.00.jpg",
+          "similarity": 0.2083
+        }
+      ],
+      "a car driving on a city street": [
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 10.0,
+          "t_end": 11.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./10.00.jpg",
+          "similarity": 0.2097
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 8.0,
+          "t_end": 9.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./8.00.jpg",
+          "similarity": 0.2084
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 74.0,
+          "t_end": 75.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./74.00.jpg",
+          "similarity": 0.2066
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 37.0,
+          "t_end": 38.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./37.00.jpg",
+          "similarity": 0.2053
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 33.0,
+          "t_end": 34.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./33.00.jpg",
+          "similarity": 0.2051
+        }
+      ],
+      "someone recording video on a phone": [
+        {
+          "filename": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME.mp4",
+          "t_start": 0.0,
+          "t_end": 1.0,
+          "thumbnail": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME/0.00.jpg",
+          "similarity": 0.1882
+        },
+        {
+          "filename": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME.mp4",
+          "t_start": 1.0,
+          "t_end": 2.0,
+          "thumbnail": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME/1.00.jpg",
+          "similarity": 0.1796
+        },
+        {
+          "filename": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME.mp4",
+          "t_start": 2.0,
+          "t_end": 3.0,
+          "thumbnail": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME/2.00.jpg",
+          "similarity": 0.1773
+        },
+        {
+          "filename": "1qjlfpr_Biddeford Maine ICE Threatens Family.mp4",
+          "t_start": 6.0,
+          "t_end": 7.0,
+          "thumbnail": "1qjlfpr_Biddeford Maine ICE Threatens Family/6.00.jpg",
+          "similarity": 0.1678
+        },
+        {
+          "filename": "1qjlfpr_Biddeford Maine ICE Threatens Family.mp4",
+          "t_start": 0.0,
+          "t_end": 1.0,
+          "thumbnail": "1qjlfpr_Biddeford Maine ICE Threatens Family/0.00.jpg",
+          "similarity": 0.1632
+        }
+      ],
+      "federal agents in tactical vests": [
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 6.0,
+          "t_end": 7.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/6.00.jpg",
+          "similarity": 0.2375
+        },
+        {
+          "filename": "1qjlfpr_Biddeford Maine ICE Threatens Family.mp4",
+          "t_start": 10.0,
+          "t_end": 11.0,
+          "thumbnail": "1qjlfpr_Biddeford Maine ICE Threatens Family/10.00.jpg",
+          "similarity": 0.2246
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 7.0,
+          "t_end": 8.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/7.00.jpg",
+          "similarity": 0.2221
+        },
+        {
+          "filename": "1qjlfpr_Biddeford Maine ICE Threatens Family.mp4",
+          "t_start": 8.0,
+          "t_end": 9.0,
+          "thumbnail": "1qjlfpr_Biddeford Maine ICE Threatens Family/8.00.jpg",
+          "similarity": 0.2179
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 5.0,
+          "t_end": 6.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/5.00.jpg",
+          "similarity": 0.2162
+        }
+      ]
+    },
+    "qwen3vl_2b": {
+      "a police officer detaining a person": [
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 13.0,
+          "t_end": 14.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/13.00.jpg",
+          "similarity": 0.5433
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 27.0,
+          "t_end": 28.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/27.00.jpg",
+          "similarity": 0.5401
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 8.0,
+          "t_end": 9.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/8.00.jpg",
+          "similarity": 0.5336
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 26.0,
+          "t_end": 27.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/26.00.jpg",
+          "similarity": 0.5305
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 14.0,
+          "t_end": 15.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/14.00.jpg",
+          "similarity": 0.53
+        }
+      ],
+      "a person being handcuffed": [
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 13.0,
+          "t_end": 14.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/13.00.jpg",
+          "similarity": 0.484
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 4.0,
+          "t_end": 5.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/4.00.jpg",
+          "similarity": 0.4709
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 8.0,
+          "t_end": 9.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/8.00.jpg",
+          "similarity": 0.4698
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 2.0,
+          "t_end": 3.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/2.00.jpg",
+          "similarity": 0.4691
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 27.0,
+          "t_end": 28.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/27.00.jpg",
+          "similarity": 0.4654
+        }
+      ],
+      "a distressed family with young children": [
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 2.0,
+          "t_end": 3.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/2.00.jpg",
+          "similarity": 0.36
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 0.0,
+          "t_end": 1.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/0.00.jpg",
+          "similarity": 0.3557
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 39.0,
+          "t_end": 40.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./39.00.jpg",
+          "similarity": 0.3535
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 15.0,
+          "t_end": 16.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./15.00.jpg",
+          "similarity": 0.3533
+        },
+        {
+          "filename": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME.mp4",
+          "t_start": 2.0,
+          "t_end": 3.0,
+          "thumbnail": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME/2.00.jpg",
+          "similarity": 0.3524
+        }
+      ],
+      "people protesting in the street": [
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 0.0,
+          "t_end": 1.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/0.00.jpg",
+          "similarity": 0.4743
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 1.0,
+          "t_end": 2.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/1.00.jpg",
+          "similarity": 0.4245
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 23.0,
+          "t_end": 24.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./23.00.jpg",
+          "similarity": 0.4237
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 26.0,
+          "t_end": 27.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./26.00.jpg",
+          "similarity": 0.4195
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 2.0,
+          "t_end": 3.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/2.00.jpg",
+          "similarity": 0.4148
+        }
+      ],
+      "a politician or official speaking to the press": [
+        {
+          "filename": "1qjwu6d_Chris Murphy observes immigration court and helps young family with 2 year old avoid detention from ICE officers outside the court.mp4",
+          "t_start": 142.0,
+          "t_end": 143.0,
+          "thumbnail": "1qjwu6d_Chris Murphy observes immigration court and helps young family with 2 year old avoid detention from ICE officers outside the court/142.00.jpg",
+          "similarity": 0.5387
+        },
+        {
+          "filename": "1qjwu6d_Chris Murphy observes immigration court and helps young family with 2 year old avoid detention from ICE officers outside the court.mp4",
+          "t_start": 62.0,
+          "t_end": 63.0,
+          "thumbnail": "1qjwu6d_Chris Murphy observes immigration court and helps young family with 2 year old avoid detention from ICE officers outside the court/62.00.jpg",
+          "similarity": 0.5387
+        },
+        {
+          "filename": "1qjwu6d_Chris Murphy observes immigration court and helps young family with 2 year old avoid detention from ICE officers outside the court.mp4",
+          "t_start": 102.0,
+          "t_end": 103.0,
+          "thumbnail": "1qjwu6d_Chris Murphy observes immigration court and helps young family with 2 year old avoid detention from ICE officers outside the court/102.00.jpg",
+          "similarity": 0.5376
+        },
+        {
+          "filename": "1qjwu6d_Chris Murphy observes immigration court and helps young family with 2 year old avoid detention from ICE officers outside the court.mp4",
+          "t_start": 114.0,
+          "t_end": 115.0,
+          "thumbnail": "1qjwu6d_Chris Murphy observes immigration court and helps young family with 2 year old avoid detention from ICE officers outside the court/114.00.jpg",
+          "similarity": 0.5359
+        },
+        {
+          "filename": "1qjwu6d_Chris Murphy observes immigration court and helps young family with 2 year old avoid detention from ICE officers outside the court.mp4",
+          "t_start": 156.0,
+          "t_end": 157.0,
+          "thumbnail": "1qjwu6d_Chris Murphy observes immigration court and helps young family with 2 year old avoid detention from ICE officers outside the court/156.00.jpg",
+          "similarity": 0.5358
+        }
+      ],
+      "a car driving on a city street": [
+        {
+          "filename": "1qjlfpr_Biddeford Maine ICE Threatens Family.mp4",
+          "t_start": 12.0,
+          "t_end": 13.0,
+          "thumbnail": "1qjlfpr_Biddeford Maine ICE Threatens Family/12.00.jpg",
+          "similarity": 0.4805
+        },
+        {
+          "filename": "1qjlfpr_Biddeford Maine ICE Threatens Family.mp4",
+          "t_start": 18.0,
+          "t_end": 19.0,
+          "thumbnail": "1qjlfpr_Biddeford Maine ICE Threatens Family/18.00.jpg",
+          "similarity": 0.4643
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 60.0,
+          "t_end": 61.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./60.00.jpg",
+          "similarity": 0.4426
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 6.0,
+          "t_end": 7.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./6.00.jpg",
+          "similarity": 0.4406
+        },
+        {
+          "filename": "1qjlfpr_Biddeford Maine ICE Threatens Family.mp4",
+          "t_start": 11.0,
+          "t_end": 12.0,
+          "thumbnail": "1qjlfpr_Biddeford Maine ICE Threatens Family/11.00.jpg",
+          "similarity": 0.4377
+        }
+      ],
+      "someone recording video on a phone": [
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 32.0,
+          "t_end": 33.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/32.00.jpg",
+          "similarity": 0.45
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 30.0,
+          "t_end": 31.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/30.00.jpg",
+          "similarity": 0.4375
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 31.0,
+          "t_end": 32.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/31.00.jpg",
+          "similarity": 0.4306
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 27.0,
+          "t_end": 28.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/27.00.jpg",
+          "similarity": 0.4036
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 26.0,
+          "t_end": 27.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/26.00.jpg",
+          "similarity": 0.3994
+        }
+      ],
+      "federal agents in tactical vests": [
+        {
+          "filename": "1qjlfpr_Biddeford Maine ICE Threatens Family.mp4",
+          "t_start": 8.0,
+          "t_end": 9.0,
+          "thumbnail": "1qjlfpr_Biddeford Maine ICE Threatens Family/8.00.jpg",
+          "similarity": 0.5036
+        },
+        {
+          "filename": "1qjlfpr_Biddeford Maine ICE Threatens Family.mp4",
+          "t_start": 1.0,
+          "t_end": 2.0,
+          "thumbnail": "1qjlfpr_Biddeford Maine ICE Threatens Family/1.00.jpg",
+          "similarity": 0.4885
+        },
+        {
+          "filename": "1qjlfpr_Biddeford Maine ICE Threatens Family.mp4",
+          "t_start": 7.0,
+          "t_end": 8.0,
+          "thumbnail": "1qjlfpr_Biddeford Maine ICE Threatens Family/7.00.jpg",
+          "similarity": 0.4515
+        },
+        {
+          "filename": "1qjlfpr_Biddeford Maine ICE Threatens Family.mp4",
+          "t_start": 4.0,
+          "t_end": 5.0,
+          "thumbnail": "1qjlfpr_Biddeford Maine ICE Threatens Family/4.00.jpg",
+          "similarity": 0.4426
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 63.0,
+          "t_end": 64.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./63.00.jpg",
+          "similarity": 0.4277
+        }
+      ]
+    },
+    "qwen3vl_8b": {
+      "a police officer detaining a person": [
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 12.0,
+          "t_end": 13.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/12.00.jpg",
+          "similarity": 0.497
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 8.0,
+          "t_end": 9.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/8.00.jpg",
+          "similarity": 0.4735
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 13.0,
+          "t_end": 14.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/13.00.jpg",
+          "similarity": 0.4499
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 14.0,
+          "t_end": 15.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/14.00.jpg",
+          "similarity": 0.4418
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 11.0,
+          "t_end": 12.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/11.00.jpg",
+          "similarity": 0.4411
+        }
+      ],
+      "a person being handcuffed": [
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 12.0,
+          "t_end": 13.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/12.00.jpg",
+          "similarity": 0.4797
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 8.0,
+          "t_end": 9.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/8.00.jpg",
+          "similarity": 0.4505
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 4.0,
+          "t_end": 5.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/4.00.jpg",
+          "similarity": 0.447
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 11.0,
+          "t_end": 12.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/11.00.jpg",
+          "similarity": 0.4428
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 13.0,
+          "t_end": 14.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/13.00.jpg",
+          "similarity": 0.4404
+        }
+      ],
+      "a distressed family with young children": [
+        {
+          "filename": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME.mp4",
+          "t_start": 2.0,
+          "t_end": 3.0,
+          "thumbnail": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME/2.00.jpg",
+          "similarity": 0.3326
+        },
+        {
+          "filename": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME.mp4",
+          "t_start": 1.0,
+          "t_end": 2.0,
+          "thumbnail": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME/1.00.jpg",
+          "similarity": 0.3003
+        },
+        {
+          "filename": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME.mp4",
+          "t_start": 0.0,
+          "t_end": 1.0,
+          "thumbnail": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME/0.00.jpg",
+          "similarity": 0.2988
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 74.0,
+          "t_end": 75.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./74.00.jpg",
+          "similarity": 0.264
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 71.0,
+          "t_end": 72.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./71.00.jpg",
+          "similarity": 0.2569
+        }
+      ],
+      "people protesting in the street": [
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 20.0,
+          "t_end": 21.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./20.00.jpg",
+          "similarity": 0.331
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 1.0,
+          "t_end": 2.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/1.00.jpg",
+          "similarity": 0.3159
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 22.0,
+          "t_end": 23.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./22.00.jpg",
+          "similarity": 0.3149
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 0.0,
+          "t_end": 1.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/0.00.jpg",
+          "similarity": 0.314
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 15.0,
+          "t_end": 16.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/15.00.jpg",
+          "similarity": 0.3139
+        }
+      ],
+      "a politician or official speaking to the press": [
+        {
+          "filename": "1qjwu6d_Chris Murphy observes immigration court and helps young family with 2 year old avoid detention from ICE officers outside the court.mp4",
+          "t_start": 37.0,
+          "t_end": 38.0,
+          "thumbnail": "1qjwu6d_Chris Murphy observes immigration court and helps young family with 2 year old avoid detention from ICE officers outside the court/37.00.jpg",
+          "similarity": 0.4032
+        },
+        {
+          "filename": "1qjwu6d_Chris Murphy observes immigration court and helps young family with 2 year old avoid detention from ICE officers outside the court.mp4",
+          "t_start": 31.0,
+          "t_end": 32.0,
+          "thumbnail": "1qjwu6d_Chris Murphy observes immigration court and helps young family with 2 year old avoid detention from ICE officers outside the court/31.00.jpg",
+          "similarity": 0.4001
+        },
+        {
+          "filename": "1qjwu6d_Chris Murphy observes immigration court and helps young family with 2 year old avoid detention from ICE officers outside the court.mp4",
+          "t_start": 146.0,
+          "t_end": 147.0,
+          "thumbnail": "1qjwu6d_Chris Murphy observes immigration court and helps young family with 2 year old avoid detention from ICE officers outside the court/146.00.jpg",
+          "similarity": 0.3888
+        },
+        {
+          "filename": "1qjwu6d_Chris Murphy observes immigration court and helps young family with 2 year old avoid detention from ICE officers outside the court.mp4",
+          "t_start": 176.0,
+          "t_end": 177.0,
+          "thumbnail": "1qjwu6d_Chris Murphy observes immigration court and helps young family with 2 year old avoid detention from ICE officers outside the court/176.00.jpg",
+          "similarity": 0.3849
+        },
+        {
+          "filename": "1qjwu6d_Chris Murphy observes immigration court and helps young family with 2 year old avoid detention from ICE officers outside the court.mp4",
+          "t_start": 56.0,
+          "t_end": 57.0,
+          "thumbnail": "1qjwu6d_Chris Murphy observes immigration court and helps young family with 2 year old avoid detention from ICE officers outside the court/56.00.jpg",
+          "similarity": 0.3831
+        }
+      ],
+      "a car driving on a city street": [
+        {
+          "filename": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME.mp4",
+          "t_start": 4.0,
+          "t_end": 5.0,
+          "thumbnail": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME/4.00.jpg",
+          "similarity": 0.3656
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 6.0,
+          "t_end": 7.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./6.00.jpg",
+          "similarity": 0.3577
+        },
+        {
+          "filename": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME.mp4",
+          "t_start": 1.0,
+          "t_end": 2.0,
+          "thumbnail": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME/1.00.jpg",
+          "similarity": 0.3475
+        },
+        {
+          "filename": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME.mp4",
+          "t_start": 3.0,
+          "t_end": 4.0,
+          "thumbnail": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME/3.00.jpg",
+          "similarity": 0.3349
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 69.0,
+          "t_end": 70.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./69.00.jpg",
+          "similarity": 0.3348
+        }
+      ],
+      "someone recording video on a phone": [
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 32.0,
+          "t_end": 33.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/32.00.jpg",
+          "similarity": 0.2933
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 30.0,
+          "t_end": 31.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/30.00.jpg",
+          "similarity": 0.2825
+        },
+        {
+          "filename": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26).mp4",
+          "t_start": 31.0,
+          "t_end": 32.0,
+          "thumbnail": "1qjjlzl_ICE kidnapping a teenager with a media crew. (1_21_26)/31.00.jpg",
+          "similarity": 0.2797
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 10.0,
+          "t_end": 11.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./10.00.jpg",
+          "similarity": 0.2669
+        },
+        {
+          "filename": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME.mp4",
+          "t_start": 0.0,
+          "t_end": 1.0,
+          "thumbnail": "1qjng9o_ICE follows mother home and kidnaps her after dropping her daughter off at school (01_22) Portland, ME/0.00.jpg",
+          "similarity": 0.2667
+        }
+      ],
+      "federal agents in tactical vests": [
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 63.0,
+          "t_end": 64.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./63.00.jpg",
+          "similarity": 0.3873
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 67.0,
+          "t_end": 68.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./67.00.jpg",
+          "similarity": 0.368
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 14.0,
+          "t_end": 15.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./14.00.jpg",
+          "similarity": 0.3587
+        },
+        {
+          "filename": "1qjlfpr_Biddeford Maine ICE Threatens Family.mp4",
+          "t_start": 4.0,
+          "t_end": 5.0,
+          "thumbnail": "1qjlfpr_Biddeford Maine ICE Threatens Family/4.00.jpg",
+          "similarity": 0.3578
+        },
+        {
+          "filename": "1qjj8ll_Compton, CA (1_21_26)..mp4",
+          "t_start": 68.0,
+          "t_end": 69.0,
+          "thumbnail": "1qjj8ll_Compton, CA (1_21_26)./68.00.jpg",
+          "similarity": 0.3566
+        }
+      ]
+    }
+  }
+}
